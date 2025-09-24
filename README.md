@@ -1,6 +1,6 @@
-# Tranquen - Workflow Automation Platform
+# Bldrwrk - Workflow Automation Platform
 
-A modern, visual workflow automation platform similar to n8n, built with Next.js, React Flow, and PostgreSQL.
+
 
 ## Features
 
